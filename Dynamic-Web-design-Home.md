@@ -13,3 +13,65 @@ click to sign in with google
 <img width="2646" height="1388" alt="image" src="https://github.com/user-attachments/assets/fd5f848d-3779-4c30-9173-a1c2b42c6d77" />
 
 <img width="1528" height="478" alt="image" src="https://github.com/user-attachments/assets/2e0fd66a-8b69-42f9-99b0-cb2c56e43527" />
+<img width="2846" height="1598" alt="image" src="https://github.com/user-attachments/assets/b339ec6b-8b53-4839-baa7-fffa8b03c8f6" />
+<img width="1608" height="812" alt="image" src="https://github.com/user-attachments/assets/f8e5e955-1048-456e-aa37-43646bb5f8c2" />
+
+```python
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Lead Form</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 40px; background: #f0f4f8; }
+    .card { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); max-width: 360px; }
+    input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+    #status { font-weight: bold; font-size: 14px; margin-top: 5px; }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h3>Join Our Business Portal</h3>
+  <label for="email">Enter your corporate email address:</label>
+  <input type="email" id="email" placeholder="you@company.com">
+  <div id="status"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+```
+<img width="1550" height="380" alt="image" src="https://github.com/user-attachments/assets/6822ae57-e2d9-46b0-a643-f46244b01fe7" />
+<img width="1554" height="1294" alt="image" src="https://github.com/user-attachments/assets/fe6a5bb7-95bb-4511-b0f1-12a6e2713c09" />
+
+<img width="1960" height="1312" alt="image" src="https://github.com/user-attachments/assets/d017d381-cf43-43be-8125-66891d90154e" />
+
+```python
+document.getElementById('email').addEventListener('input', function(e) {
+  let email = e.target.value;
+  let statusDiv = document.getElementById('status');
+
+  if (email.length < 5) {
+    statusDiv.innerText = "";
+    return;
+  }
+
+  // Simulate our backend business rules running instantly
+  let bannedDomains = ['gmail.com', 'yahoo.com', 'hotmail.com', 'outlook.com'];
+  let domain = email.split('@')[1] ? email.split('@')[1].toLowerCase() : '';
+
+  if (bannedDomains.includes(domain)) {
+    statusDiv.style.color = 'red';
+    statusDiv.innerText = '❌ Personal generic accounts not allowed. Corporate domains only!';
+  } else if (domain.includes('.')) {
+    statusDiv.style.color = 'green';
+    statusDiv.innerText = '✅ Corporate email verified! Proceed to sign up.';
+  } else {
+    statusDiv.style.color = 'orange';
+    statusDiv.innerText = '✍️ Typing email domain...';
+  }
+});
+
+```
