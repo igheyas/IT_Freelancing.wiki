@@ -77,3 +77,5 @@ document.getElementById('email').addEventListener('input', function(e) {
 ```
 <img width="1592" height="538" alt="image" src="https://github.com/user-attachments/assets/c0c1532a-5742-4ba7-b2a9-76a89e92461c" />
 <img width="2868" height="1604" alt="image" src="https://github.com/user-attachments/assets/794a817d-215e-4739-b62b-a47f5f77fac5" />
+<img width="1776" height="1232" alt="image" src="https://github.com/user-attachments/assets/31071f5a-5982-44db-b3fd-c4139e113b4d" />
+<img width="2862" height="1630" alt="image" src="https://github.com/user-attachments/assets/cde1ea57-9edd-40f1-b881-997d17cbeaf9" />
