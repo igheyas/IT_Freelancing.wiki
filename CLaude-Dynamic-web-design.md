@@ -20,3 +20,18 @@ https://code.visualstudio.com/
 <img width="2408" height="1620" alt="image" src="https://github.com/user-attachments/assets/96123d34-40e0-4ac4-90c9-da98a8589dad" />
 Go to:
 👉 https://www.apachefriends.org/
+<img width="2248" height="1156" alt="image" src="https://github.com/user-attachments/assets/71c08919-463d-4806-93e9-856f5bf67921" />
+<img width="1754" height="700" alt="image" src="https://github.com/user-attachments/assets/9adf1293-5c49-4ec7-b5b4-a84df8aa6bda" />
+# type click here
+<img width="2774" height="1636" alt="image" src="https://github.com/user-attachments/assets/8d00d52e-a447-45bd-9563-15b8021ac724" />
+<img width="2774" height="1636" alt="image" src="https://github.com/user-attachments/assets/69e9fcd9-ea10-4b94-8ddb-3a9d1db76c96" />
+<img width="1672" height="748" alt="image" src="https://github.com/user-attachments/assets/72b4ffab-1704-4aa4-a0c6-6871bbe692f2" />
+<img width="2462" height="1618" alt="image" src="https://github.com/user-attachments/assets/a79b7ce1-c00c-4a1f-a284-c502c4939076" />
+<img width="1720" height="830" alt="image" src="https://github.com/user-attachments/assets/b147fc2b-8136-4014-829c-08578e6ec0ba" />
+<img width="1492" height="336" alt="image" src="https://github.com/user-attachments/assets/190e01cd-431e-4666-9c01-42c9d058b9e7" />
+<img width="968" height="420" alt="image" src="https://github.com/user-attachments/assets/a9c9bb3b-32ea-479c-b886-e87b5c5ab34a" />
+<img width="1536" height="278" alt="image" src="https://github.com/user-attachments/assets/df5ba88c-d3b9-41ea-a653-2a50c36c75e8" />
+<img width="1714" height="430" alt="image" src="https://github.com/user-attachments/assets/edf8ed21-3b19-4cff-a77d-df5773e781da" />
+<img width="1874" height="428" alt="image" src="https://github.com/user-attachments/assets/e96bd0ae-ec73-4a1e-a14f-d0be2a522851" />
+<img width="1914" height="930" alt="image" src="https://github.com/user-attachments/assets/118c05d2-8078-437a-b037-6d6ba4380c6c" />
+<img width="1762" height="790" alt="image" src="https://github.com/user-attachments/assets/0c28e881-2ffb-4084-ba9f-51064a3d3eac" />
