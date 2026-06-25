@@ -50,3 +50,62 @@ Go to:
 <img width="2004" height="1282" alt="image" src="https://github.com/user-attachments/assets/51842b50-3a95-4fc9-a559-183149835272" />
 <img width="2004" height="1282" alt="image" src="https://github.com/user-attachments/assets/a1b99597-2d1d-4405-8d5c-c7d80af471a4" />
 <img width="2202" height="930" alt="image" src="https://github.com/user-attachments/assets/e9404948-5d9d-4ff0-b557-54be921d077f" />
+<img width="2386" height="1534" alt="image" src="https://github.com/user-attachments/assets/6570046d-f671-4a51-b596-0454da359384" />
+<img width="1400" height="302" alt="image" src="https://github.com/user-attachments/assets/4c9e1aac-9819-4984-ba28-339f1b88a673" />
+
+```python
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First PHP Site</title>
+</head>
+<body>
+
+  <?php
+    $name = "Iffat";
+    $hour = date("H");
+
+    if ($hour < 12) {
+        $greeting = "Good morning";
+    } elseif ($hour < 18) {
+        $greeting = "Good afternoon";
+    } else {
+        $greeting = "Good evening";
+    }
+  ?>
+
+  <h1><?php echo "$greeting, $name!"; ?></h1>
+  <p>Server time is: <strong><?php echo date("H:i:s"); ?></strong></p>
+
+  <h2>Counter: <span id="count">0</span></h2>
+  <button onclick="increment()">Click me!</button>
+
+  <script>
+    let count = 0;
+    function increment() {
+      count++;
+      document.getElementById("count").textContent = count;
+    }
+  </script>
+
+</body>
+</html>
+
+```
+<img width="1186" height="110" alt="image" src="https://github.com/user-attachments/assets/f6bf3876-4cd2-46cc-b286-3ffccebf7697" />
+
+<img width="2720" height="1400" alt="image" src="https://github.com/user-attachments/assets/de09dc93-c2bc-402d-a2e5-7d66e431c1b4" />
+<img width="1492" height="344" alt="image" src="https://github.com/user-attachments/assets/9482a69d-26bc-40dc-bc05-c34de3332178" />
+<img width="1518" height="372" alt="image" src="https://github.com/user-attachments/assets/a37b9784-c04a-4cdb-a562-44d07662b790" />
+
+Paste the above code on VS window, then press ctrl+S
+
+<img width="1514" height="378" alt="image" src="https://github.com/user-attachments/assets/1803ac92-00f9-410c-bc19-27a6f58a614b" />
+
+```python
+http://localhost/mysite/
+```
+
+<img width="1598" height="686" alt="image" src="https://github.com/user-attachments/assets/cf1f61de-f44a-45af-b748-96d9385ba299" />
+
