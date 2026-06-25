@@ -10,4 +10,6 @@ click to sign in with google
 <img width="2776" height="1608" alt="image" src="https://github.com/user-attachments/assets/d6535fc1-cbfa-4e33-957c-8f6aabeb56bd" />
 <img width="1546" height="446" alt="image" src="https://github.com/user-attachments/assets/c0b91f91-cd19-429c-8a20-8e33a0517f33" />
 <img width="2200" height="942" alt="image" src="https://github.com/user-attachments/assets/c7b644d9-d9c2-4903-8003-6ec35c1552ff" />
+<img width="2646" height="1388" alt="image" src="https://github.com/user-attachments/assets/fd5f848d-3779-4c30-9173-a1c2b42c6d77" />
+
 <img width="1528" height="478" alt="image" src="https://github.com/user-attachments/assets/2e0fd66a-8b69-42f9-99b0-cb2c56e43527" />
