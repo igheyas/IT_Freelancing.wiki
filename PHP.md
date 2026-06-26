@@ -119,3 +119,43 @@ $city = "Nottingham";
 <img width="1030" height="496" alt="image" src="https://github.com/user-attachments/assets/3e8b5da4-b993-4856-80dc-e8331340e8d7" />
 <img width="1186" height="388" alt="image" src="https://github.com/user-attachments/assets/6ecfe901-e667-40fe-9e52-d3bae23b5be8" />
 <img width="1540" height="764" alt="image" src="https://github.com/user-attachments/assets/01584263-f84d-4ab8-93ea-4a0244933ab4" />
+
+```python
+<!DOCTYPE html>
+<html>
+<body>
+
+    <?php
+        for ($i = 1; $i <= 5; $i++) {
+            echo "Line number $i <br>";
+        }
+    ?>
+
+</body>
+</html>
+<img width="1008" height="170" alt="image" src="https://github.com/user-attachments/assets/5d06f9ce-3f26-4b7e-b7cb-dc549f5296bb" />
+
+```
+<img width="1108" height="468" alt="image" src="https://github.com/user-attachments/assets/de892262-528c-4f48-865d-fc89913d2ebc" />
+<img width="1230" height="716" alt="image" src="https://github.com/user-attachments/assets/d53d19c1-1a46-4a39-b238-7a20c9f4f692" />
+<img width="1106" height="362" alt="image" src="https://github.com/user-attachments/assets/c3920714-82d7-407a-8b16-60312035204b" />
+
+```php
+<!DOCTYPE html>
+<html>
+<body>
+
+    <?php
+        $fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+        foreach ($fruits as $fruit) {
+            echo "$fruit <br>";
+        }
+    ?>
+
+</body>
+</html>
+
+```
+<img width="916" height="312" alt="image" src="https://github.com/user-attachments/assets/f7f00610-8e3f-49a1-8b44-25732ba12de5" />
+<img width="746" height="344" alt="image" src="https://github.com/user-attachments/assets/816e62b5-0dfe-47b5-9f77-4d891b48a373" />
