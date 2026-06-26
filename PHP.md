@@ -50,3 +50,72 @@ $city = "Nottingham";
 </html>
 ```
 <img width="1126" height="100" alt="image" src="https://github.com/user-attachments/assets/fb375670-e0c8-4b34-b3ce-72f3ae199d4d" />
+<img width="1462" height="426" alt="image" src="https://github.com/user-attachments/assets/04a607e8-cf69-41d3-9d95-e295b952c663" />
+<img width="1514" height="772" alt="image" src="https://github.com/user-attachments/assets/dca9a964-672b-4b3e-95eb-38f070aad1e0" />
+
+```php
+<!DOCTYPE html>
+<html>
+<body>
+
+    <?php
+        $price = 100;
+        $discount = 20;
+        $final = $price - $discount;
+
+        echo "Original price: $price <br>";
+        echo "Discount: $discount <br>";
+        echo "Final price: $final";
+    ?>
+
+</body>
+</html>
+```
+<img width="1116" height="196" alt="image" src="https://github.com/user-attachments/assets/2393f04f-cbc7-4829-b54b-dd1637d71828" />
+
+<img width="1004" height="390" alt="image" src="https://github.com/user-attachments/assets/1109812a-26b3-4d3e-bf6a-373d63d553e2" />
+<img width="1544" height="510" alt="image" src="https://github.com/user-attachments/assets/7db79814-74b4-4d20-b74b-4b90654f4c58" />
+
+```php
+<!DOCTYPE html>
+<html>
+<body>
+
+    <?php
+        $age = 20;
+
+        if ($age >= 18) {
+            echo "You are an adult.";
+        } else {
+            echo "You are a minor.";
+        }
+    ?>
+
+</body>
+</html>
+```
+<img width="1488" height="284" alt="image" src="https://github.com/user-attachments/assets/134989a5-358b-42cf-bf33-686cc886d95d" />
+<img width="746" height="200" alt="image" src="https://github.com/user-attachments/assets/01bb4013-99d9-4478-8a6a-298114dacd7f" />
+<img width="1432" height="154" alt="image" src="https://github.com/user-attachments/assets/7efd3b7b-0b8a-4940-810e-47be70e3eba8" />
+
+```php
+<!DOCTYPE html>
+<html>
+<body>
+
+    <?php
+        $age = 10;
+
+        if ($age >= 18) {
+            echo "You are an adult.";
+        } else {
+            echo "You are a minor.";
+        }
+    ?>
+
+</body>
+</html>
+```
+<img width="1030" height="496" alt="image" src="https://github.com/user-attachments/assets/3e8b5da4-b993-4856-80dc-e8331340e8d7" />
+<img width="1186" height="388" alt="image" src="https://github.com/user-attachments/assets/6ecfe901-e667-40fe-9e52-d3bae23b5be8" />
+<img width="1540" height="764" alt="image" src="https://github.com/user-attachments/assets/01584263-f84d-4ab8-93ea-4a0244933ab4" />
